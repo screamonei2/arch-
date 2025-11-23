@@ -1,0 +1,5 @@
+{
+  "name": "ArchAgent",
+  "description": "An AI-powered software architecture visualizer that generates interactive diagrams and detailed technical explanations based on user prompts.",
+  "requestFramePermissions": []
+}
